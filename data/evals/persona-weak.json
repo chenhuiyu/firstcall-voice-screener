@@ -1,0 +1,156 @@
+{
+  "call_sid": "eval-persona-weak",
+  "candidate_id": "persona-weak",
+  "candidate_name": "Sam Patel (fictional)",
+  "role": "Applied AI Engineer",
+  "company": "Meridian Labs (fictional \u2014 replace with the real hiring company)",
+  "overall_score": 1.4,
+  "recommendation": "No",
+  "dimension_scores": {
+    "technical_depth": {
+      "name": "Technical depth",
+      "score": 1.3,
+      "n_answers": 3
+    },
+    "problem_solving": {
+      "name": "Problem-solving / follow-up quality",
+      "score": 1.7,
+      "n_answers": 3
+    },
+    "communication": {
+      "name": "Communication clarity",
+      "score": 1.5,
+      "n_answers": 2
+    },
+    "motivation_fit": {
+      "name": "Motivation / role fit",
+      "score": 1.0,
+      "n_answers": 1
+    }
+  },
+  "answers": [
+    {
+      "question_id": "q1_build_0_to_1",
+      "transcript": "I worked on AI stuff at my last job. It was pretty good. The hardest part was, you know, just getting it to work.",
+      "score_draft": 1,
+      "was_follow_up": false
+    },
+    {
+      "question_id": "q2_retrieval",
+      "transcript": "I would use AI to search. Maybe embeddings or something. Ten million is a lot, so I would need a big database.",
+      "score_draft": 2,
+      "was_follow_up": false
+    },
+    {
+      "question_id": "q3_evals",
+      "transcript": "I would just test it and see if it feels better. If users like it, that means it is better.",
+      "score_draft": 1,
+      "was_follow_up": false
+    },
+    {
+      "question_id": "q4_production",
+      "transcript": "I have not really had that happen. If it did I would probably restart it or ask someone on the team.",
+      "score_draft": 2,
+      "was_follow_up": false
+    },
+    {
+      "question_id": "q5_motivation",
+      "transcript": "I want any LLM job really. This one sounded interesting.",
+      "score_draft": 1,
+      "was_follow_up": false
+    }
+  ],
+  "duration_seconds": 420.0,
+  "strengths": [
+    "No dimension scored 4 or above; see transcripts for detail."
+  ],
+  "risks": [
+    "Technical depth",
+    "Problem-solving / follow-up quality",
+    "Communication clarity",
+    "Motivation / role fit"
+  ],
+  "red_flags": [
+    {
+      "question_id": "q1_build_0_to_1",
+      "code": "no_numbers",
+      "severity": "medium",
+      "label": "No numbers",
+      "detail": "No metric, latency, scale, or percentage \u2014 strong answers name a number."
+    },
+    {
+      "question_id": "q1_build_0_to_1",
+      "code": "vague",
+      "severity": "medium",
+      "label": "Vague / filler language",
+      "detail": "Contains filler: 'pretty good'."
+    },
+    {
+      "question_id": "q2_retrieval",
+      "code": "vague",
+      "severity": "medium",
+      "label": "Vague / filler language",
+      "detail": "Contains filler: 'or something'."
+    },
+    {
+      "question_id": "q3_evals",
+      "code": "no_numbers",
+      "severity": "medium",
+      "label": "No numbers",
+      "detail": "No metric, latency, scale, or percentage \u2014 strong answers name a number."
+    },
+    {
+      "question_id": "q3_evals",
+      "code": "vague",
+      "severity": "medium",
+      "label": "Vague / filler language",
+      "detail": "Contains filler: 'feels better'."
+    },
+    {
+      "question_id": "q4_production",
+      "code": "dodge",
+      "severity": "high",
+      "label": "Dodged the question",
+      "detail": "Deflects instead of answering: 'ask someone'."
+    },
+    {
+      "question_id": "q4_production",
+      "code": "no_example",
+      "severity": "high",
+      "label": "No production incident example",
+      "detail": "The role requires production debugging, but no incident was described."
+    },
+    {
+      "question_id": "q5_motivation",
+      "code": "too_short",
+      "severity": "medium",
+      "label": "Too short to judge",
+      "detail": "Only 10 words \u2014 not enough signal to score fairly."
+    }
+  ],
+  "next_step_questions": [
+    {
+      "dimension": "motivation_fit",
+      "dimension_name": "Motivation / role fit",
+      "question": "What part of this role would you find hardest in month one, and why?"
+    },
+    {
+      "dimension": "motivation_fit",
+      "dimension_name": "Motivation / role fit",
+      "question": "What do you want to own in the first three months \u2014 and what would success look like in numbers?"
+    },
+    {
+      "dimension": "technical_depth",
+      "dimension_name": "Technical depth",
+      "question": "Walk me through the exact retrieval stack you would build for a 10M-item catalog \u2014 what breaks first at that scale?"
+    }
+  ],
+  "suggested_next_steps": [
+    "What part of this role would you find hardest in month one, and why?",
+    "What do you want to own in the first three months \u2014 and what would success look like in numbers?",
+    "Walk me through the exact retrieval stack you would build for a 10M-item catalog \u2014 what breaks first at that scale?"
+  ],
+  "persona_label": "Weak \u2014 vague, dodges follow-ups, no specifics",
+  "expected_recommendation": "No",
+  "calibration_ok": true
+}

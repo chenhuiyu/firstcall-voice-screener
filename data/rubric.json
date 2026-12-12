@@ -1,0 +1,45 @@
+{
+    "dimensions": [
+        {
+            "id": "technical_depth",
+            "levels": {
+                "1": "Vague or incorrect claims; cannot explain how their own system worked.",
+                "3": "Explains their system correctly; knows standard approaches and trade-offs.",
+                "5": "Precise, first-principles reasoning; names failure modes, numbers, and what they would change next time."
+            },
+            "name": "Technical depth",
+            "what_it_measures": "Real, specific knowledge of LLM systems: retrieval, ranking, evals, serving \u2014 not buzzwords."
+        },
+        {
+            "id": "problem_solving",
+            "levels": {
+                "1": "Cannot adapt; repeats the same answer or dodges the follow-up.",
+                "3": "Engages with the follow-up; gives a reasonable approach with some gaps.",
+                "5": "Breaks the problem down, considers alternatives, and states assumptions and how to test them."
+            },
+            "name": "Problem-solving / follow-up quality",
+            "what_it_measures": "How the candidate reasons when pushed: do follow-up answers get sharper or fall apart?"
+        },
+        {
+            "id": "communication",
+            "levels": {
+                "1": "Rambling, jargon-heavy, or too short to judge.",
+                "3": "Mostly clear; some structure; needs prompting to be concrete.",
+                "5": "Crisp and structured: context, decision, result \u2014 with a concrete example."
+            },
+            "name": "Communication clarity",
+            "what_it_measures": "Can a non-expert follow the answer in one listen? Structured, concise, concrete."
+        },
+        {
+            "id": "motivation_fit",
+            "levels": {
+                "1": "No clear reason for this role; wants any LLM job.",
+                "3": "Plausible interest; connects past work to the role at a high level.",
+                "5": "Specific, credible fit: names what excites them about this product and what they want to own."
+            },
+            "name": "Motivation / role fit",
+            "what_it_measures": "Genuine interest in this role and a realistic view of the work (shipping, evals, production)."
+        }
+    ],
+    "scale": "1-5 per dimension. 1 = clear no, 3 = meets the bar with gaps, 5 = clearly above bar. Never reveal scores aloud on the call."
+}

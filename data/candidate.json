@@ -1,0 +1,28 @@
+{
+    "_note": "MOCK DATA ONLY \u2014 fictional person. Do not contact. Replace with a real candidate's resume / JD inputs by swapping this file; never commit real candidate PII to the repo.",
+    "applied_role": "Applied AI Engineer, Meridian Labs",
+    "candidate_id": "mock-001",
+    "current_role": "Machine Learning Engineer, ShopLane (fictional e-commerce company)",
+    "email": "alex.tan.mock@example.com",
+    "headline": "MLE building LLM product search and support copilots",
+    "name": "Alex Tan",
+    "phone": "+65 8000 0000",
+    "projects": [
+        {
+            "detail": "Built a chat assistant that helps shoppers find products by intent rather than keywords; owned retrieval, ranking, and offline evals.",
+            "name": "LLM product search assistant (0 to 1)"
+        },
+        {
+            "detail": "Built an agent that drafts replies for support agents, with human review and guardrails for refunds and order changes.",
+            "name": "Support copilot"
+        }
+    ],
+    "skills": [
+        "Python",
+        "LLM evals",
+        "Retrieval / RAG",
+        "Embeddings",
+        "Production ML"
+    ],
+    "years_experience": 4
+}

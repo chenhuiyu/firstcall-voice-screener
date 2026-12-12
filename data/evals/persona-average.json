@@ -1,0 +1,111 @@
+{
+  "call_sid": "eval-persona-average",
+  "candidate_id": "persona-average",
+  "candidate_name": "Jordan Lee (fictional)",
+  "role": "Applied AI Engineer",
+  "company": "Meridian Labs (fictional \u2014 replace with the real hiring company)",
+  "overall_score": 3.0,
+  "recommendation": "Yes",
+  "dimension_scores": {
+    "technical_depth": {
+      "name": "Technical depth",
+      "score": 3.0,
+      "n_answers": 3
+    },
+    "problem_solving": {
+      "name": "Problem-solving / follow-up quality",
+      "score": 3.0,
+      "n_answers": 3
+    },
+    "communication": {
+      "name": "Communication clarity",
+      "score": 3.0,
+      "n_answers": 2
+    },
+    "motivation_fit": {
+      "name": "Motivation / role fit",
+      "score": 3.0,
+      "n_answers": 1
+    }
+  },
+  "answers": [
+    {
+      "question_id": "q1_build_0_to_1",
+      "transcript": "I built a chatbot for our support team. The hardest part was making it accurate, so we used retrieval and tested it with users before launch.",
+      "score_draft": 3,
+      "was_follow_up": false
+    },
+    {
+      "question_id": "q2_retrieval",
+      "transcript": "I would use embeddings to search the catalog and then rank the results. For ten million items I would use a vector database and measure accuracy on some test queries.",
+      "score_draft": 3,
+      "was_follow_up": false
+    },
+    {
+      "question_id": "q3_evals",
+      "transcript": "I would run evals on a test set before shipping and check the results. If the new model scores better, we ship it, and we watch user feedback after launch.",
+      "score_draft": 3,
+      "was_follow_up": false
+    },
+    {
+      "question_id": "q4_production",
+      "transcript": "Once the model started giving worse answers, I checked the logs, found a bad prompt, fixed it, and redeployed. After that I watched the metrics for a while.",
+      "score_draft": 3,
+      "was_follow_up": false
+    },
+    {
+      "question_id": "q5_motivation",
+      "transcript": "I like working on LLM products and this role looks like a good fit for my experience. In three months I would like to contribute to the main product.",
+      "score_draft": 3,
+      "was_follow_up": false
+    }
+  ],
+  "duration_seconds": 420.0,
+  "strengths": [
+    "No dimension scored 4 or above; see transcripts for detail."
+  ],
+  "risks": [
+    "No dimension scored below 3; no major risk flagged in this screen."
+  ],
+  "red_flags": [
+    {
+      "question_id": "q1_build_0_to_1",
+      "code": "no_numbers",
+      "severity": "medium",
+      "label": "No numbers",
+      "detail": "No metric, latency, scale, or percentage \u2014 strong answers name a number."
+    },
+    {
+      "question_id": "q3_evals",
+      "code": "no_numbers",
+      "severity": "medium",
+      "label": "No numbers",
+      "detail": "No metric, latency, scale, or percentage \u2014 strong answers name a number."
+    }
+  ],
+  "next_step_questions": [
+    {
+      "dimension": "motivation_fit",
+      "dimension_name": "Motivation / role fit",
+      "question": "What part of this role would you find hardest in month one, and why?"
+    },
+    {
+      "dimension": "motivation_fit",
+      "dimension_name": "Motivation / role fit",
+      "question": "What do you want to own in the first three months \u2014 and what would success look like in numbers?"
+    },
+    {
+      "dimension": "communication",
+      "dimension_name": "Communication clarity",
+      "question": "Explain your last project to a non-technical stakeholder in 60 seconds \u2014 context, decision, result."
+    }
+  ],
+  "suggested_next_steps": [
+    "What part of this role would you find hardest in month one, and why?",
+    "What do you want to own in the first three months \u2014 and what would success look like in numbers?",
+    "Explain your last project to a non-technical stakeholder in 60 seconds \u2014 context, decision, result."
+  ],
+  "persona_label": "Average \u2014 correct but generic, few numbers",
+  "expected_recommendation": "Yes",
+  "calibration_ok": true
+}

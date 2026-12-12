@@ -1,0 +1,19 @@
+{
+    "company": "Meridian Labs (fictional \u2014 replace with the real hiring company)",
+    "interview_focus": "This screen checks whether the candidate has actually shipped LLM products, can reason about retrieval and evals, and can communicate clearly under time pressure \u2014 not trivia.",
+    "location": "Singapore (hybrid)",
+    "must_haves": [
+        "3+ years building production ML / LLM systems in Python",
+        "Hands-on retrieval / RAG: embeddings, ranking, and measuring retrieval quality",
+        "Experience designing evals for LLM features and shipping model changes safely",
+        "Production debugging: latency, cost, quality regressions, and guardrails"
+    ],
+    "nice_to_haves": [
+        "Multimodal models or embedding models",
+        "Experience taking an LLM product from 0 to 1",
+        "Familiarity with voice / conversational agents"
+    ],
+    "role": "Applied AI Engineer",
+    "summary": "Build and ship LLM-powered product features end to end: retrieval, evals, guardrails, and production serving. This is the role the phone screen is for.",
+    "team": "Applied AI \u2014 customer-facing LLM products"
+}
